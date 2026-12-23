@@ -1,0 +1,12 @@
+[metadata]
+name = "gty"
+version = "0.1.0"
+release = "r0"
+arch = "x86_64"
+description = "Tests and benchmarks for Goscript"
+author = "admin"
+license = "MIT"
+main = "main.gjs"
+files = ["__self__.gjs", "main.gjs", "src/", "README.md", "LICENSE"]
+
+[dependencies]
